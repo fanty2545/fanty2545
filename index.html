@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kickstarter - Bring a creative project to life</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-left">
+                <a href="#" class="logo">
+                    <svg viewBox="0 0 1024 1024" width="24" height="24">
+                        <path d="M950.154 0H73.846C33.127 0 0 33.127 0 73.846v876.308C0 990.873 33.127 1024 73.846 1024h876.308c40.719 0 73.846-33.127 73.846-73.846V73.846C1024 33.127 990.873 0 950.154 0zm-76.8 491.323h-163.84v236.308h-153.6V491.323h-81.92v-153.6l81.92-40.96V215.04c0-112.64 71.68-184.32 184.32-184.32h122.88v153.6h-81.92c-30.72 0-61.44 30.72-61.44 61.44v51.2h143.36v-61.44h153.6v215.04l-142.36 40.96z" fill="#05CE78"/>
+                    </svg>
+                    <span>Kickstarter</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#" class="nav-link">Explore</a>
+                    <a href="#" class="nav-link">Start a project</a>
+                </div>
+            </div>
+            <div class="nav-right">
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search" class="search-input">
+                </div>
+                <a href="#" class="nav-link">Log in</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Bring a creative project to life.</h1>
+                <p>On Kickstarter, creative projects come to life through the direct support of people like you.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">246,946</div>
+                        <div class="stat-label">projects funded</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">$7.9B</div>
+                        <div class="stat-label">towards creative work</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">97M</div>
+                        <div class="stat-label">pledges</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured projects</h2>
+                <a href="#" class="see-all">See all <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="projects-carousel">
+                <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <img src="https://via.placeholder.com/400x300/667eea/ffffff?text=Creative+Project" alt="Project">
+                        </div>
+                        <div class="project-info">
+                            <h3>Innovative Design Studio</h3>
+                            <p>A creative workspace for designers and artists</p>
+                            <div class="project-creator">by Design Team</div>
+                            <div class="project-stats">
+                                <div class="stat-item">
+                                    <strong>$45,234</strong>
+                                    <span>pledged</span>
+                                </div>
+                                <div class="stat-item">
+                                    <strong>187%</strong>
+                                    <span>funded</span>
+                                </div>
+                                <div class="stat-item">
+                                    <strong>12</strong>
+                                    <span>days to go</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <img src="https://via.placeholder.com/400x300/f093fb/ffffff?text=Art+Project" alt="Project">
+                        </div>
+                        <div class="project-info">
+                            <h3>Artistic Expression Gallery</h3>
+                            <p>Contemporary art gallery showcasing emerging artists</p>
+                            <div class="project-creator">by Art Collective</div>
+                            <div class="project-stats">
+                                <div class="stat-item">
+                                    <strong>$32,890</strong>
+                                    <span>pledged</span>
+                                </div>
+                                <div class="stat-item">
+                                    <strong>164%</strong>
+                                    <span>funded</span>
+                                </div>
+                                <div class="stat-item">
+                                    <strong>8</strong>
+                                    <span>days to go</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <img src="https://via.placeholder.com/400x300/4facfe/ffffff?text=Tech+Innovation" alt="Project">
+                        </div>
+                        <div class="project-info">
+                            <h3>Smart Home Revolution</h3>
+                            <p>Next-gen IoT devices for modern living</p>
+                            <div class="project-creator">by Tech Innovators</div>
+                            <div class="project-stats">
+                                <div class="stat-item">
+                                    <strong>$78,456</strong>
+                                    <span>pledged</span>
+                                </div>
+                                <div class="stat-item">
+                                    <strong>261%</strong>
+                                    <span>funded</span>
+                                </div>
+                                <div class="stat-item">
+                                    <strong>15</strong>
+                                    <span>days to go</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <img src="https://via.placeholder.com/400x300/43e97b/ffffff?text=Game+Project" alt="Project">
+                        </div>
+                        <div class="project-info">
+                            <h3>Epic Adventure Game</h3>
+                            <p>An immersive RPG experience with stunning graphics</p>
+                            <div class="project-creator">by Game Studios</div>
+                            <div class="project-stats">
+                                <div class="stat-item">
+                                    <strong>$124,567</strong>
+                                    <span>pledged</span>
+                                </div>
+                                <div class="stat-item">
+                                    <strong>415%</strong>
+                                    <span>funded</span>
+                                </div>
+                                <div class="stat-item">
+                                    <strong>20</strong>
+                                    <span>days to go</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2>Explore projects</h2>
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <i class="fas fa-palette"></i>
+                    <h3>Arts</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-music"></i>
+                    <h3>Music</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-film"></i>
+                    <h3>Film & Video</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Publishing</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Games</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-laptop"></i>
+                    <h3>Technology</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Food</h3>
+                </a>
+                <a href="#" class="category-card">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>Fashion</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended Section -->
+    <section class="recommended">
+        <div class="container">
+            <div class="section-header">
+                <h2>Recommended for you</h2>
+                <a href="#" class="see-all">See all <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="projects-grid-4">
+                <div class="project-card small">
+                    <div class="project-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <img src="https://via.placeholder.com/300x200/fa709a/ffffff?text=Music+Album" alt="Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>Indie Music Album</h3>
+                        <p>New album from indie artist</p>
+                        <div class="project-creator">by Musician Name</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 72%;"></div>
+                        </div>
+                        <div class="project-meta">
+                            <span><strong>72%</strong> funded</span>
+                            <span><strong>5</strong> days left</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card small">
+                    <div class="project-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <img src="https://via.placeholder.com/300x200/30cfd0/ffffff?text=Documentary" alt="Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>Documentary Film</h3>
+                        <p>Environmental documentary</p>
+                        <div class="project-creator">by Film Maker</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 45%;"></div>
+                        </div>
+                        <div class="project-meta">
+                            <span><strong>45%</strong> funded</span>
+                            <span><strong>18</strong> days left</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card small">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <img src="https://via.placeholder.com/300x200/a8edea/ffffff?text=Board+Game" alt="Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>Strategy Board Game</h3>
+                        <p>Family-friendly strategy game</p>
+                        <div class="project-creator">by Game Designer</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 89%;"></div>
+                        </div>
+                        <div class="project-meta">
+                            <span><strong>89%</strong> funded</span>
+                            <span><strong>10</strong> days left</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card small">
+                    <div class="project-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                        <img src="https://via.placeholder.com/300x200/ff9a9e/ffffff?text=Fashion+Line" alt="Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>Sustainable Fashion</h3>
+                        <p>Eco-friendly clothing line</p>
+                        <div class="project-creator">by Designer Studio</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 134%;"></div>
+                        </div>
+                        <div class="project-meta">
+                            <span><strong>134%</strong> funded</span>
+                            <span><strong>7</strong> days left</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How Kickstarter works</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-icon">1</div>
+                    <h3>Find a project you want to support</h3>
+                    <p>Explore projects and choose one that sparks your interest</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">2</div>
+                    <h3>Pledge money in exchange for rewards</h3>
+                    <p>Support the project and receive unique rewards</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">3</div>
+                    <h3>Help bring the project to life</h3>
+                    <p>Your backing helps creators reach their goals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Our charter</a></li>
+                        <li><a href="#">Stats</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Jobs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Our Rules</a></li>
+                        <li><a href="#">Creator Resources</a></li>
+                        <li><a href="#">Patrons</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>More from Kickstarter</h4>
+                    <ul>
+                        <li><a href="#">Newsletters</a></li>
+                        <li><a href="#">Kickstarter Magazine</a></li>
+                        <li><a href="#">The Creative Independent</a></li>
+                        <li><a href="#">Mobile apps</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Social</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kickstarter, PBC</p>
+                <div class="footer-links">
+                    <a href="#">Terms of use</a>
+                    <a href="#">Privacy policy</a>
+                    <a href="#">Cookie policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
